@@ -1,0 +1,43 @@
+{
+  "name": "bookmark-curator",
+  "version": "1.0.0",
+  "description": "Curates and organizes browser bookmarks",
+  "keywords": [
+    "bookmark",
+    "agent",
+    "ai",
+    "llm",
+    "organize"
+  ],
+  "homepage": "https://github.com/loktar00/Bookmark-Curator#readme",
+  "bugs": {
+    "url": "https://github.com/loktar00/Bookmark-Curator/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/loktar00/Bookmark-Curator.git"
+  },
+  "license": "ISC",
+  "author": "loktar00",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "devDependencies": {
+    "@types/node": "^24.9.1",
+    "dotenv": "^17.2.3",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "cheerio": "^1.1.2",
+    "jsdom": "^27.0.1",
+    "node-fetch": "^3.3.2",
+    "openai": "^6.7.0",
+    "p-limit": "^7.2.0",
+    "playwright": "npm:rebrowser-playwright@^1.52.0"
+  }
+}
